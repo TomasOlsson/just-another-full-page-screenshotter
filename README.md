@@ -28,7 +28,7 @@ The behaviour can be changed under Settings (Smart / Hide all / Leave as is).
 2. Turn on **Developer mode**
 3. Click **Load unpacked** and select this folder
 
-**Firefox 128+ (from source, temporary):**
+**Firefox 140+ (from source, temporary):**
 open `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on…** → select `manifest.json`.
 The add-on is removed when Firefox restarts.
 
