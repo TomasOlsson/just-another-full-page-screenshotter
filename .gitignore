@@ -1,0 +1,19 @@
+# Build output
+dist/
+*.zip
+*.xpi
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Python cache from the store image scripts
+__pycache__/
+
+# Kept locally, not published: store listing material and test page
+store/
+test/
+build.ps1

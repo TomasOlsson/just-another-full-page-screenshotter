@@ -1,0 +1,186 @@
+{
+  "extName": {
+    "message": "Just another full page screenshotter"
+  },
+  "extDescription": {
+    "message": "Ta et skjermbilde av hele siden. Faste og klebrige elementer (headere, footere, chatknapper) dupliseres ikke."
+  },
+  "actionTitle": {
+    "message": "Ta skjermbilde av hele siden"
+  },
+  "commandDesc": {
+    "message": "Ta skjermbilde av hele den aktive fanen"
+  },
+  "popupTitle": {
+    "message": "Skjermbilde av hele siden"
+  },
+  "captureButton": {
+    "message": "Ta skjermbilde av hele siden"
+  },
+  "phasePrepare": {
+    "message": "Forbereder siden…"
+  },
+  "phaseCapture": {
+    "message": "Tar bilde $P1$ av $P2$…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "phaseEncode": {
+    "message": "Setter sammen bildet…"
+  },
+  "phaseDone": {
+    "message": "Ferdig!"
+  },
+  "settings": {
+    "message": "Innstillinger"
+  },
+  "fixedLabel": {
+    "message": "Faste elementer (header, footer, chatknapper)"
+  },
+  "fixedSmart": {
+    "message": "Smart – toppelementer bare øverst, bunnelementer bare nederst"
+  },
+  "fixedHide": {
+    "message": "Skjul alle faste elementer"
+  },
+  "fixedKeep": {
+    "message": "Ikke rør (vises i hvert bilde)"
+  },
+  "preloadLabel": {
+    "message": "Rull gjennom siden først (laster inn lazy-bilder)"
+  },
+  "delayLabel": {
+    "message": "Ventetid per bilde:"
+  },
+  "maxFramesLabel": {
+    "message": "Maks antall skjermhøyder"
+  },
+  "shortcutHint": {
+    "message": "Hurtigtast:"
+  },
+  "errorTabSwitched": {
+    "message": "Fanen ble byttet under opptaket. Bli på fanen til det er ferdig."
+  },
+  "errorRestricted": {
+    "message": "Denne siden kan ikke fotograferes (nettleserens egne sider som chrome:// og about: samt utvidelsesbutikkene er sperret)."
+  },
+  "resultTitle": {
+    "message": "Skjermbilde"
+  },
+  "resultTitleWith": {
+    "message": "Skjermbilde – $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadPng": {
+    "message": "Last ned PNG"
+  },
+  "downloadJpg": {
+    "message": "Last ned JPG"
+  },
+  "copy": {
+    "message": "Kopier"
+  },
+  "zoomTitle": {
+    "message": "Veksle mellom tilpass til bredde og 100 %"
+  },
+  "zoom100": {
+    "message": "100 %"
+  },
+  "zoomFit": {
+    "message": "Tilpass"
+  },
+  "notFound": {
+    "message": "Fant ikke skjermbildet"
+  },
+  "notFoundHint": {
+    "message": "Bare de 5 siste lagres."
+  },
+  "partsCount": {
+    "message": "$P1$ deler",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeSplit": {
+    "message": "Siden er så lang at bildet er delt opp i flere deler (nettlesere støtter bilder opptil ~32 000 px høye)."
+  },
+  "noticeTruncated": {
+    "message": "Siden var lengre enn maks antall skjermhøyder og er kuttet. Øk grensen under Innstillinger for å få med mer."
+  },
+  "partLabel": {
+    "message": "Del $P1$ av $P2$ · $P3$ × $P4$ px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "partSuffix": {
+    "message": " (del $P1$ av $P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "copied": {
+    "message": "Bildet er kopiert"
+  },
+  "partCopied": {
+    "message": "Del $P1$ kopiert",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "Kunne ikke kopiere: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "imgAlt": {
+    "message": "Skjermbilde av $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "defaultFileName": {
+    "message": "skjermbilde"
+  },
+  "languageLabel": {
+    "message": "Språk"
+  },
+  "languageAuto": {
+    "message": "Automatisk (nettleserens språk)"
+  }
+}

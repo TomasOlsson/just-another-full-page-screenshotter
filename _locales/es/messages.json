@@ -1,0 +1,186 @@
+{
+  "extName": {
+    "message": "Just another full page screenshotter"
+  },
+  "extDescription": {
+    "message": "Captura la página completa. Los elementos fijos y adhesivos (cabeceras, pies de página, botones de chat) no se duplican."
+  },
+  "actionTitle": {
+    "message": "Captura de página completa"
+  },
+  "commandDesc": {
+    "message": "Capturar la página completa de la pestaña actual"
+  },
+  "popupTitle": {
+    "message": "Captura de página completa"
+  },
+  "captureButton": {
+    "message": "Capturar toda la página"
+  },
+  "phasePrepare": {
+    "message": "Preparando la página…"
+  },
+  "phaseCapture": {
+    "message": "Capturando imagen $P1$ de $P2$…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "phaseEncode": {
+    "message": "Uniendo la imagen…"
+  },
+  "phaseDone": {
+    "message": "¡Listo!"
+  },
+  "settings": {
+    "message": "Ajustes"
+  },
+  "fixedLabel": {
+    "message": "Elementos fijos (cabecera, pie de página, botones de chat)"
+  },
+  "fixedSmart": {
+    "message": "Inteligente – elementos superiores solo arriba, inferiores solo abajo"
+  },
+  "fixedHide": {
+    "message": "Ocultar todos los elementos fijos"
+  },
+  "fixedKeep": {
+    "message": "No tocar (se ven en cada imagen)"
+  },
+  "preloadLabel": {
+    "message": "Recorrer la página primero (carga imágenes diferidas)"
+  },
+  "delayLabel": {
+    "message": "Espera por imagen:"
+  },
+  "maxFramesLabel": {
+    "message": "Máx. número de alturas de pantalla"
+  },
+  "shortcutHint": {
+    "message": "Atajo:"
+  },
+  "errorTabSwitched": {
+    "message": "Se cambió de pestaña durante la captura. Quédate en la pestaña hasta que termine."
+  },
+  "errorRestricted": {
+    "message": "Esta página no se puede capturar (las páginas internas del navegador como chrome:// y about:, y las tiendas de extensiones, están bloqueadas)."
+  },
+  "resultTitle": {
+    "message": "Captura"
+  },
+  "resultTitleWith": {
+    "message": "Captura – $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadPng": {
+    "message": "Descargar PNG"
+  },
+  "downloadJpg": {
+    "message": "Descargar JPG"
+  },
+  "copy": {
+    "message": "Copiar"
+  },
+  "zoomTitle": {
+    "message": "Alternar entre ajustar al ancho y 100 %"
+  },
+  "zoom100": {
+    "message": "100 %"
+  },
+  "zoomFit": {
+    "message": "Ajustar"
+  },
+  "notFound": {
+    "message": "No se encontró la captura"
+  },
+  "notFoundHint": {
+    "message": "Solo se guardan las 5 más recientes."
+  },
+  "partsCount": {
+    "message": "$P1$ partes",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeSplit": {
+    "message": "La página es tan larga que la imagen se ha dividido en varias partes (los navegadores admiten imágenes de hasta ~32 000 px de alto)."
+  },
+  "noticeTruncated": {
+    "message": "La página superaba el máximo de alturas de pantalla y se ha recortado. Aumenta el límite en Ajustes para incluir más."
+  },
+  "partLabel": {
+    "message": "Parte $P1$ de $P2$ · $P3$ × $P4$ px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "partSuffix": {
+    "message": " (parte $P1$ de $P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "copied": {
+    "message": "Imagen copiada"
+  },
+  "partCopied": {
+    "message": "Parte $P1$ copiada",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "No se pudo copiar: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "imgAlt": {
+    "message": "Captura de $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "defaultFileName": {
+    "message": "captura"
+  },
+  "languageLabel": {
+    "message": "Idioma"
+  },
+  "languageAuto": {
+    "message": "Automático (idioma del navegador)"
+  }
+}

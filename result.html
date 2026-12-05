@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="resultTitle"></title>
+  <link rel="stylesheet" href="result.css">
+</head>
+<body>
+  <header>
+    <div class="meta">
+      <h1 id="title" data-i18n="resultTitle"></h1>
+      <div class="sub"><a id="url" target="_blank" rel="noopener"></a> · <span id="info"></span></div>
+    </div>
+    <div class="actions">
+      <button id="png" class="primary" data-i18n="downloadPng"></button>
+      <button id="jpg" data-i18n="downloadJpg"></button>
+      <button id="copy" data-i18n="copy"></button>
+      <button id="zoom" data-i18n-title="zoomTitle" data-i18n="zoom100"></button>
+    </div>
+  </header>
+  <div id="notice" class="notice" hidden></div>
+  <main id="images"></main>
+  <div id="toast" class="toast" hidden></div>
+  <script src="compat.js"></script>
+  <script src="i18n.js"></script>
+  <script src="db.js"></script>
+  <script src="result.js"></script>
+</body>
+</html>

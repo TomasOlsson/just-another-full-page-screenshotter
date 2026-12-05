@@ -1,0 +1,186 @@
+{
+  "extName": {
+    "message": "Just another full page screenshotter"
+  },
+  "extDescription": {
+    "message": "Ota kuvakaappaus koko sivusta. Kiinteitä ja tarttuvia elementtejä (ylä- ja alatunnisteet, chat-painikkeet) ei monisteta."
+  },
+  "actionTitle": {
+    "message": "Ota kuvakaappaus koko sivusta"
+  },
+  "commandDesc": {
+    "message": "Ota kuvakaappaus koko nykyisestä välilehdestä"
+  },
+  "popupTitle": {
+    "message": "Koko sivun kuvakaappaus"
+  },
+  "captureButton": {
+    "message": "Kaappaa koko sivu"
+  },
+  "phasePrepare": {
+    "message": "Valmistellaan sivua…"
+  },
+  "phaseCapture": {
+    "message": "Otetaan kuvaa $P1$/$P2$…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "phaseEncode": {
+    "message": "Yhdistetään kuvaa…"
+  },
+  "phaseDone": {
+    "message": "Valmis!"
+  },
+  "settings": {
+    "message": "Asetukset"
+  },
+  "fixedLabel": {
+    "message": "Kiinteät elementit (ylätunniste, alatunniste, chat-painikkeet)"
+  },
+  "fixedSmart": {
+    "message": "Älykäs – yläelementit vain ylhäällä, alaelementit vain alhaalla"
+  },
+  "fixedHide": {
+    "message": "Piilota kaikki kiinteät elementit"
+  },
+  "fixedKeep": {
+    "message": "Älä muuta (näkyy jokaisessa kuvassa)"
+  },
+  "preloadLabel": {
+    "message": "Vieritä sivu ensin läpi (lataa laiskasti ladattavat kuvat)"
+  },
+  "delayLabel": {
+    "message": "Viive kuvaa kohden:"
+  },
+  "maxFramesLabel": {
+    "message": "Näytön korkeuksien enimmäismäärä"
+  },
+  "shortcutHint": {
+    "message": "Pikanäppäin:"
+  },
+  "errorTabSwitched": {
+    "message": "Välilehteä vaihdettiin kaappauksen aikana. Pysy välilehdellä, kunnes kaappaus on valmis."
+  },
+  "errorRestricted": {
+    "message": "Tätä sivua ei voi kaapata (selaimen omat sivut, kuten chrome:// ja about:, sekä laajennuskaupat on estetty)."
+  },
+  "resultTitle": {
+    "message": "Kuvakaappaus"
+  },
+  "resultTitleWith": {
+    "message": "Kuvakaappaus – $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadPng": {
+    "message": "Lataa PNG"
+  },
+  "downloadJpg": {
+    "message": "Lataa JPG"
+  },
+  "copy": {
+    "message": "Kopioi"
+  },
+  "zoomTitle": {
+    "message": "Vaihda leveyteen sovituksen ja 100 %:n välillä"
+  },
+  "zoom100": {
+    "message": "100 %"
+  },
+  "zoomFit": {
+    "message": "Sovita"
+  },
+  "notFound": {
+    "message": "Kuvakaappausta ei löytynyt"
+  },
+  "notFoundHint": {
+    "message": "Vain 5 viimeisintä säilytetään."
+  },
+  "partsCount": {
+    "message": "$P1$ osaa",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeSplit": {
+    "message": "Sivu on niin pitkä, että kuva on jaettu useaan osaan (selaimet tukevat enintään ~32 000 px korkeita kuvia)."
+  },
+  "noticeTruncated": {
+    "message": "Sivu oli pidempi kuin näytön korkeuksien enimmäismäärä, ja se on katkaistu. Kasvata rajaa asetuksista, jos haluat mukaan enemmän."
+  },
+  "partLabel": {
+    "message": "Osa $P1$/$P2$ · $P3$ × $P4$ px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "partSuffix": {
+    "message": " (osa $P1$/$P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "copied": {
+    "message": "Kuva kopioitu"
+  },
+  "partCopied": {
+    "message": "Osa $P1$ kopioitu",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "Kopiointi epäonnistui: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "imgAlt": {
+    "message": "Kuvakaappaus: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "defaultFileName": {
+    "message": "kuvakaappaus"
+  },
+  "languageLabel": {
+    "message": "Kieli"
+  },
+  "languageAuto": {
+    "message": "Automaattinen (selaimen kieli)"
+  }
+}

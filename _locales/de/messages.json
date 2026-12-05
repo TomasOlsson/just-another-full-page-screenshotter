@@ -1,0 +1,186 @@
+{
+  "extName": {
+    "message": "Just another full page screenshotter"
+  },
+  "extDescription": {
+    "message": "Erstellt einen Screenshot der gesamten Seite. Fixierte und sticky Elemente (Header, Footer, Chat-Buttons) werden nicht wiederholt."
+  },
+  "actionTitle": {
+    "message": "Ganzseitigen Screenshot erstellen"
+  },
+  "commandDesc": {
+    "message": "Ganzseitigen Screenshot des aktuellen Tabs erstellen"
+  },
+  "popupTitle": {
+    "message": "Ganzseitiger Screenshot"
+  },
+  "captureButton": {
+    "message": "Gesamte Seite aufnehmen"
+  },
+  "phasePrepare": {
+    "message": "Seite wird vorbereitet…"
+  },
+  "phaseCapture": {
+    "message": "Bild $P1$ von $P2$ wird aufgenommen…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "phaseEncode": {
+    "message": "Bild wird zusammengesetzt…"
+  },
+  "phaseDone": {
+    "message": "Fertig!"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "fixedLabel": {
+    "message": "Fixierte Elemente (Header, Footer, Chat-Buttons)"
+  },
+  "fixedSmart": {
+    "message": "Smart – obere Elemente nur oben, untere Elemente nur unten"
+  },
+  "fixedHide": {
+    "message": "Alle fixierten Elemente ausblenden"
+  },
+  "fixedKeep": {
+    "message": "Nicht ändern (in jedem Bild sichtbar)"
+  },
+  "preloadLabel": {
+    "message": "Seite zuerst durchscrollen (lädt Lazy-Bilder)"
+  },
+  "delayLabel": {
+    "message": "Wartezeit pro Bild:"
+  },
+  "maxFramesLabel": {
+    "message": "Max. Anzahl Bildschirmhöhen"
+  },
+  "shortcutHint": {
+    "message": "Tastenkürzel:"
+  },
+  "errorTabSwitched": {
+    "message": "Der Tab wurde während der Aufnahme gewechselt. Bleiben Sie auf dem Tab, bis sie fertig ist."
+  },
+  "errorRestricted": {
+    "message": "Diese Seite kann nicht aufgenommen werden (browsereigene Seiten wie chrome:// und about: sowie die Add-on-Stores sind gesperrt)."
+  },
+  "resultTitle": {
+    "message": "Screenshot"
+  },
+  "resultTitleWith": {
+    "message": "Screenshot – $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadPng": {
+    "message": "PNG herunterladen"
+  },
+  "downloadJpg": {
+    "message": "JPG herunterladen"
+  },
+  "copy": {
+    "message": "Kopieren"
+  },
+  "zoomTitle": {
+    "message": "Zwischen Breite anpassen und 100 % wechseln"
+  },
+  "zoom100": {
+    "message": "100 %"
+  },
+  "zoomFit": {
+    "message": "Anpassen"
+  },
+  "notFound": {
+    "message": "Screenshot nicht gefunden"
+  },
+  "notFoundHint": {
+    "message": "Nur die 5 neuesten werden gespeichert."
+  },
+  "partsCount": {
+    "message": "$P1$ Teile",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeSplit": {
+    "message": "Die Seite ist so lang, dass das Bild in mehrere Teile aufgeteilt wurde (Browser unterstützen Bilder bis ca. 32.000 px Höhe)."
+  },
+  "noticeTruncated": {
+    "message": "Die Seite war länger als die max. Anzahl Bildschirmhöhen und wurde abgeschnitten. Erhöhen Sie das Limit in den Einstellungen, um mehr aufzunehmen."
+  },
+  "partLabel": {
+    "message": "Teil $P1$ von $P2$ · $P3$ × $P4$ px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "partSuffix": {
+    "message": " (Teil $P1$ von $P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "copied": {
+    "message": "Bild kopiert"
+  },
+  "partCopied": {
+    "message": "Teil $P1$ kopiert",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "Kopieren fehlgeschlagen: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "imgAlt": {
+    "message": "Screenshot von $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "defaultFileName": {
+    "message": "screenshot"
+  },
+  "languageLabel": {
+    "message": "Sprache"
+  },
+  "languageAuto": {
+    "message": "Automatisch (Browsersprache)"
+  }
+}

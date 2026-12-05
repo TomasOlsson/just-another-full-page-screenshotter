@@ -1,0 +1,186 @@
+{
+  "extName": {
+    "message": "Just another full page screenshotter"
+  },
+  "extDescription": {
+    "message": "Ta en skärmdump av hela sidan. Fasta och klistriga element (headers, footers, chattknappar) dupliceras inte."
+  },
+  "actionTitle": {
+    "message": "Ta full page-skärmdump"
+  },
+  "commandDesc": {
+    "message": "Ta full page-skärmdump av aktuell flik"
+  },
+  "popupTitle": {
+    "message": "Full page-skärmdump"
+  },
+  "captureButton": {
+    "message": "Ta skärmdump av hela sidan"
+  },
+  "phasePrepare": {
+    "message": "Förbereder sidan…"
+  },
+  "phaseCapture": {
+    "message": "Tar bild $P1$ av $P2$…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "phaseEncode": {
+    "message": "Sätter ihop bilden…"
+  },
+  "phaseDone": {
+    "message": "Klar!"
+  },
+  "settings": {
+    "message": "Inställningar"
+  },
+  "fixedLabel": {
+    "message": "Fasta element (header, footer, chattknappar)"
+  },
+  "fixedSmart": {
+    "message": "Smart – topp-element bara överst, botten-element bara längst ner"
+  },
+  "fixedHide": {
+    "message": "Dölj alla fasta element"
+  },
+  "fixedKeep": {
+    "message": "Rör inte (visas i varje bild)"
+  },
+  "preloadLabel": {
+    "message": "Scrolla igenom sidan först (laddar lazy-bilder)"
+  },
+  "delayLabel": {
+    "message": "Väntetid per bild:"
+  },
+  "maxFramesLabel": {
+    "message": "Max antal skärmhöjder"
+  },
+  "shortcutHint": {
+    "message": "Kortkommando:"
+  },
+  "errorTabSwitched": {
+    "message": "Fliken byttes under skärmdumpen. Stanna kvar på fliken tills den är klar."
+  },
+  "errorRestricted": {
+    "message": "Den här sidan kan inte fotograferas (webbläsarens egna sidor som chrome:// och about: samt tilläggsbutikerna är spärrade)."
+  },
+  "resultTitle": {
+    "message": "Skärmdump"
+  },
+  "resultTitleWith": {
+    "message": "Skärmdump – $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadPng": {
+    "message": "Ladda ner PNG"
+  },
+  "downloadJpg": {
+    "message": "Ladda ner JPG"
+  },
+  "copy": {
+    "message": "Kopiera"
+  },
+  "zoomTitle": {
+    "message": "Växla mellan anpassa till bredd och 100 %"
+  },
+  "zoom100": {
+    "message": "100 %"
+  },
+  "zoomFit": {
+    "message": "Anpassa"
+  },
+  "notFound": {
+    "message": "Skärmdumpen hittades inte"
+  },
+  "notFoundHint": {
+    "message": "Endast de 5 senaste sparas."
+  },
+  "partsCount": {
+    "message": "$P1$ delar",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeSplit": {
+    "message": "Sidan är så lång att bilden delats upp i flera delar (webbläsare klarar max ~32 000 px höga bilder)."
+  },
+  "noticeTruncated": {
+    "message": "Sidan var längre än max antal skärmhöjder och har kapats. Öka gränsen under Inställningar om du vill ha med mer."
+  },
+  "partLabel": {
+    "message": "Del $P1$ av $P2$ · $P3$ × $P4$ px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "partSuffix": {
+    "message": " (del $P1$ av $P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "copied": {
+    "message": "Bilden är kopierad"
+  },
+  "partCopied": {
+    "message": "Del $P1$ kopierad",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "Kunde inte kopiera: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "imgAlt": {
+    "message": "Skärmdump av $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "defaultFileName": {
+    "message": "skarmdump"
+  },
+  "languageLabel": {
+    "message": "Språk"
+  },
+  "languageAuto": {
+    "message": "Automatiskt (webbläsarens språk)"
+  }
+}

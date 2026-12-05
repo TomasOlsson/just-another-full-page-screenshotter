@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="popupTitle"></title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1 data-i18n="popupTitle"></h1>
+
+  <button id="capture" class="primary" data-i18n="captureButton"></button>
+
+  <div id="progress" hidden>
+    <div class="bar"><div class="fill" id="fill"></div></div>
+    <div class="status" id="status"></div>
+  </div>
+  <div id="error" class="error" hidden></div>
+
+  <details>
+    <summary data-i18n="settings"></summary>
+
+    <label class="field">
+      <span data-i18n="languageLabel"></span>
+      <select id="language"></select>
+    </label>
+
+    <label class="field">
+      <span data-i18n="fixedLabel"></span>
+      <select id="fixedMode">
+        <option value="smart" data-i18n="fixedSmart"></option>
+        <option value="hide" data-i18n="fixedHide"></option>
+        <option value="keep" data-i18n="fixedKeep"></option>
+      </select>
+    </label>
+
+    <label class="check">
+      <input type="checkbox" id="preload">
+      <span data-i18n="preloadLabel"></span>
+    </label>
+
+    <label class="field">
+      <span><span data-i18n="delayLabel"></span> <b id="delayVal"></b> ms</span>
+      <input type="range" id="delay" min="0" max="1500" step="50">
+    </label>
+
+    <label class="field">
+      <span data-i18n="maxFramesLabel"></span>
+      <input type="number" id="maxFrames" min="1" max="500">
+    </label>
+  </details>
+
+  <p class="hint"><span data-i18n="shortcutHint"></span> <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd></p>
+
+  <script src="compat.js"></script>
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

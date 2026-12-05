@@ -1,0 +1,186 @@
+{
+  "extName": {
+    "message": "Just another full page screenshotter"
+  },
+  "extDescription": {
+    "message": "Tag et skærmbillede af hele siden. Faste og klæbende elementer (headere, footere, chatknapper) gentages ikke."
+  },
+  "actionTitle": {
+    "message": "Tag skærmbillede af hele siden"
+  },
+  "commandDesc": {
+    "message": "Tag skærmbillede af hele den aktive fane"
+  },
+  "popupTitle": {
+    "message": "Skærmbillede af hele siden"
+  },
+  "captureButton": {
+    "message": "Tag skærmbillede af hele siden"
+  },
+  "phasePrepare": {
+    "message": "Forbereder siden…"
+  },
+  "phaseCapture": {
+    "message": "Tager billede $P1$ af $P2$…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "phaseEncode": {
+    "message": "Sætter billedet sammen…"
+  },
+  "phaseDone": {
+    "message": "Færdig!"
+  },
+  "settings": {
+    "message": "Indstillinger"
+  },
+  "fixedLabel": {
+    "message": "Faste elementer (header, footer, chatknapper)"
+  },
+  "fixedSmart": {
+    "message": "Smart – topelementer kun øverst, bundelementer kun nederst"
+  },
+  "fixedHide": {
+    "message": "Skjul alle faste elementer"
+  },
+  "fixedKeep": {
+    "message": "Rør ikke (vises i hvert billede)"
+  },
+  "preloadLabel": {
+    "message": "Rul gennem siden først (indlæser lazy-billeder)"
+  },
+  "delayLabel": {
+    "message": "Ventetid pr. billede:"
+  },
+  "maxFramesLabel": {
+    "message": "Maks. antal skærmhøjder"
+  },
+  "shortcutHint": {
+    "message": "Genvej:"
+  },
+  "errorTabSwitched": {
+    "message": "Fanen blev skiftet under optagelsen. Bliv på fanen, til den er færdig."
+  },
+  "errorRestricted": {
+    "message": "Denne side kan ikke fotograferes (browserens egne sider som chrome:// og about: samt udvidelsesbutikkerne er spærret)."
+  },
+  "resultTitle": {
+    "message": "Skærmbillede"
+  },
+  "resultTitleWith": {
+    "message": "Skærmbillede – $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadPng": {
+    "message": "Download PNG"
+  },
+  "downloadJpg": {
+    "message": "Download JPG"
+  },
+  "copy": {
+    "message": "Kopiér"
+  },
+  "zoomTitle": {
+    "message": "Skift mellem tilpas til bredde og 100 %"
+  },
+  "zoom100": {
+    "message": "100 %"
+  },
+  "zoomFit": {
+    "message": "Tilpas"
+  },
+  "notFound": {
+    "message": "Skærmbilledet blev ikke fundet"
+  },
+  "notFoundHint": {
+    "message": "Kun de 5 seneste gemmes."
+  },
+  "partsCount": {
+    "message": "$P1$ dele",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeSplit": {
+    "message": "Siden er så lang, at billedet er delt op i flere dele (browsere understøtter billeder op til ~32.000 px høje)."
+  },
+  "noticeTruncated": {
+    "message": "Siden var længere end maks. antal skærmhøjder og er blevet afkortet. Øg grænsen under Indstillinger for at få mere med."
+  },
+  "partLabel": {
+    "message": "Del $P1$ af $P2$ · $P3$ × $P4$ px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "partSuffix": {
+    "message": " (del $P1$ af $P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "copied": {
+    "message": "Billedet er kopieret"
+  },
+  "partCopied": {
+    "message": "Del $P1$ kopieret",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "Kunne ikke kopiere: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "imgAlt": {
+    "message": "Skærmbillede af $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "defaultFileName": {
+    "message": "skaermbillede"
+  },
+  "languageLabel": {
+    "message": "Sprog"
+  },
+  "languageAuto": {
+    "message": "Automatisk (browserens sprog)"
+  }
+}

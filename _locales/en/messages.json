@@ -1,0 +1,186 @@
+{
+  "extName": {
+    "message": "Just another full page screenshotter"
+  },
+  "extDescription": {
+    "message": "Take a screenshot of the entire page. Fixed and sticky elements (headers, footers, chat buttons) are not duplicated."
+  },
+  "actionTitle": {
+    "message": "Take full page screenshot"
+  },
+  "commandDesc": {
+    "message": "Take a full page screenshot of the current tab"
+  },
+  "popupTitle": {
+    "message": "Full page screenshot"
+  },
+  "captureButton": {
+    "message": "Capture the entire page"
+  },
+  "phasePrepare": {
+    "message": "Preparing the page…"
+  },
+  "phaseCapture": {
+    "message": "Capturing image $P1$ of $P2$…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "phaseEncode": {
+    "message": "Stitching the image…"
+  },
+  "phaseDone": {
+    "message": "Done!"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "fixedLabel": {
+    "message": "Fixed elements (header, footer, chat buttons)"
+  },
+  "fixedSmart": {
+    "message": "Smart – top elements only at the top, bottom elements only at the bottom"
+  },
+  "fixedHide": {
+    "message": "Hide all fixed elements"
+  },
+  "fixedKeep": {
+    "message": "Leave as is (shown in every image)"
+  },
+  "preloadLabel": {
+    "message": "Scroll through the page first (loads lazy images)"
+  },
+  "delayLabel": {
+    "message": "Delay per image:"
+  },
+  "maxFramesLabel": {
+    "message": "Max number of screen heights"
+  },
+  "shortcutHint": {
+    "message": "Shortcut:"
+  },
+  "errorTabSwitched": {
+    "message": "The tab was switched during the capture. Stay on the tab until it is done."
+  },
+  "errorRestricted": {
+    "message": "This page cannot be captured (built-in browser pages such as chrome:// and about:, and the add-on stores, are blocked)."
+  },
+  "resultTitle": {
+    "message": "Screenshot"
+  },
+  "resultTitleWith": {
+    "message": "Screenshot – $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadPng": {
+    "message": "Download PNG"
+  },
+  "downloadJpg": {
+    "message": "Download JPG"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "zoomTitle": {
+    "message": "Toggle between fit to width and 100 %"
+  },
+  "zoom100": {
+    "message": "100 %"
+  },
+  "zoomFit": {
+    "message": "Fit"
+  },
+  "notFound": {
+    "message": "Screenshot not found"
+  },
+  "notFoundHint": {
+    "message": "Only the 5 most recent are kept."
+  },
+  "partsCount": {
+    "message": "$P1$ parts",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeSplit": {
+    "message": "The page is so long that the image has been split into several parts (browsers support images up to ~32,000 px tall)."
+  },
+  "noticeTruncated": {
+    "message": "The page was longer than the max number of screen heights and has been cut off. Increase the limit under Settings to include more."
+  },
+  "partLabel": {
+    "message": "Part $P1$ of $P2$ · $P3$ × $P4$ px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "partSuffix": {
+    "message": " (part $P1$ of $P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "copied": {
+    "message": "Image copied"
+  },
+  "partCopied": {
+    "message": "Part $P1$ copied",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "Could not copy: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "imgAlt": {
+    "message": "Screenshot of $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "defaultFileName": {
+    "message": "screenshot"
+  },
+  "languageLabel": {
+    "message": "Language"
+  },
+  "languageAuto": {
+    "message": "Automatic (browser language)"
+  }
+}

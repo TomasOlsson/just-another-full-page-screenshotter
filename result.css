@@ -1,0 +1,33 @@
+:root { color-scheme: light dark; --bg: #f1f3f4; --panel: #fff; --border: #dadce0; --muted: #5f6368; --accent: #1a73e8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #202124; --panel: #292a2d; --border: #3c4043; --muted: #9aa0a6; --accent: #8ab4f8; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header {
+  position: sticky; top: 0; z-index: 2; display: flex; gap: 16px; align-items: center; justify-content: space-between;
+  padding: 10px 20px; background: var(--panel); border-bottom: 1px solid var(--border);
+}
+.meta { min-width: 0; }
+h1 { margin: 0; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sub { color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sub a { color: inherit; }
+.actions { display: flex; gap: 8px; flex-shrink: 0; }
+button {
+  padding: 7px 14px; border-radius: 6px; border: 1px solid var(--border); background: var(--panel);
+  color: inherit; font: 500 13px system-ui, sans-serif; cursor: pointer;
+}
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+@media (prefers-color-scheme: dark) { button.primary { color: #202124; } }
+button:disabled { opacity: .5; cursor: default; }
+.notice { margin: 12px 20px 0; padding: 8px 12px; border-radius: 6px; background: #fef7e0; color: #7a4f01; font-size: 13px; }
+@media (prefers-color-scheme: dark) { .notice { background: #4a3c10; color: #fde293; } }
+main { padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+figure { margin: 0; max-width: 100%; }
+figcaption { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 12px; margin-bottom: 4px; }
+figcaption button { padding: 2px 8px; font-size: 12px; }
+img { display: block; box-shadow: 0 1px 4px rgba(0,0,0,.25); background: #fff; }
+body.fit img { max-width: 100%; height: auto; }
+body:not(.fit) main { align-items: flex-start; overflow-x: auto; }
+.toast {
+  position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); padding: 8px 16px; border-radius: 6px;
+  background: #323232; color: #fff; font-size: 13px;
+}

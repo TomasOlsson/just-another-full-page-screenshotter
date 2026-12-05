@@ -1,0 +1,186 @@
+{
+  "extName": {
+    "message": "Just another full page screenshotter"
+  },
+  "extDescription": {
+    "message": "Capturez la page entière. Les éléments fixes et collants (en-têtes, pieds de page, boutons de chat) ne sont pas dupliqués."
+  },
+  "actionTitle": {
+    "message": "Capture de la page entière"
+  },
+  "commandDesc": {
+    "message": "Capturer la page entière de l’onglet actif"
+  },
+  "popupTitle": {
+    "message": "Capture de page entière"
+  },
+  "captureButton": {
+    "message": "Capturer toute la page"
+  },
+  "phasePrepare": {
+    "message": "Préparation de la page…"
+  },
+  "phaseCapture": {
+    "message": "Capture de l’image $P1$ sur $P2$…",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "phaseEncode": {
+    "message": "Assemblage de l’image…"
+  },
+  "phaseDone": {
+    "message": "Terminé !"
+  },
+  "settings": {
+    "message": "Paramètres"
+  },
+  "fixedLabel": {
+    "message": "Éléments fixes (en-tête, pied de page, boutons de chat)"
+  },
+  "fixedSmart": {
+    "message": "Intelligent – éléments du haut seulement en haut, éléments du bas seulement en bas"
+  },
+  "fixedHide": {
+    "message": "Masquer tous les éléments fixes"
+  },
+  "fixedKeep": {
+    "message": "Ne pas modifier (visibles sur chaque image)"
+  },
+  "preloadLabel": {
+    "message": "Faire défiler la page d’abord (charge les images différées)"
+  },
+  "delayLabel": {
+    "message": "Délai par image :"
+  },
+  "maxFramesLabel": {
+    "message": "Nombre max. de hauteurs d’écran"
+  },
+  "shortcutHint": {
+    "message": "Raccourci :"
+  },
+  "errorTabSwitched": {
+    "message": "L’onglet a été changé pendant la capture. Restez sur l’onglet jusqu’à la fin."
+  },
+  "errorRestricted": {
+    "message": "Cette page ne peut pas être capturée (les pages internes du navigateur comme chrome:// et about:, ainsi que les boutiques d’extensions, sont bloquées)."
+  },
+  "resultTitle": {
+    "message": "Capture d’écran"
+  },
+  "resultTitleWith": {
+    "message": "Capture d’écran – $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "downloadPng": {
+    "message": "Télécharger PNG"
+  },
+  "downloadJpg": {
+    "message": "Télécharger JPG"
+  },
+  "copy": {
+    "message": "Copier"
+  },
+  "zoomTitle": {
+    "message": "Basculer entre ajuster à la largeur et 100 %"
+  },
+  "zoom100": {
+    "message": "100 %"
+  },
+  "zoomFit": {
+    "message": "Ajuster"
+  },
+  "notFound": {
+    "message": "Capture introuvable"
+  },
+  "notFoundHint": {
+    "message": "Seules les 5 plus récentes sont conservées."
+  },
+  "partsCount": {
+    "message": "$P1$ parties",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "noticeSplit": {
+    "message": "La page est si longue que l’image a été divisée en plusieurs parties (les navigateurs gèrent des images jusqu’à ~32 000 px de haut)."
+  },
+  "noticeTruncated": {
+    "message": "La page dépassait le nombre max. de hauteurs d’écran et a été tronquée. Augmentez la limite dans les Paramètres pour en inclure davantage."
+  },
+  "partLabel": {
+    "message": "Partie $P1$ sur $P2$ · $P3$ × $P4$ px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "partSuffix": {
+    "message": " (partie $P1$ sur $P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "copied": {
+    "message": "Image copiée"
+  },
+  "partCopied": {
+    "message": "Partie $P1$ copiée",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailed": {
+    "message": "Impossible de copier : $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "imgAlt": {
+    "message": "Capture d’écran de $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "defaultFileName": {
+    "message": "capture"
+  },
+  "languageLabel": {
+    "message": "Langue"
+  },
+  "languageAuto": {
+    "message": "Automatique (langue du navigateur)"
+  }
+}
